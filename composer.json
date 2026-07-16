@@ -6,7 +6,7 @@
     "require": {
         "php": ">=7.3",
         "yiisoft/yii2": "~2.0.25",
-        "ochen-studio/yii2-base": "~1.0.0",
+        "ochen-studio/yii2-base": "^2.1",
         "ochen-studio/yii2-model": "~1.0.0",
         "sem-soft/yii2-helpers": "~2.0.1"
     },
